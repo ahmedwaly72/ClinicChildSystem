@@ -1,0 +1,1104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="GroupControl1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <assembly alias="DevExpress.XtraEditors.v16.1" name="DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+  <data name="LabelControl4.AutoSizeMode" type="DevExpress.XtraEditors.LabelAutoSizeMode, DevExpress.XtraEditors.v16.1">
+    <value>None</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="LabelControl4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 475</value>
+  </data>
+  <data name="LabelControl4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>281, 48</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="LabelControl4.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="LabelControl4.Text" xml:space="preserve">
+    <value>من داخل شجرة الحسابات يمكنك سحب اى حساب فرعى ونقله تحت حساب رئيسي اخر</value>
+  </data>
+  <data name="&gt;&gt;LabelControl4.Name" xml:space="preserve">
+    <value>LabelControl4</value>
+  </data>
+  <data name="&gt;&gt;LabelControl4.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;LabelControl4.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;LabelControl4.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="BackBt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>148, 105</value>
+  </data>
+  <data name="BackBt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="BackBt.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="BackBt.Text" xml:space="preserve">
+    <value>تراجع</value>
+  </data>
+  <data name="&gt;&gt;BackBt.Name" xml:space="preserve">
+    <value>BackBt</value>
+  </data>
+  <data name="&gt;&gt;BackBt.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;BackBt.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;BackBt.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="ParentAccTreeLookup.EditValue" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ParentAccTreeLookup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 177</value>
+  </data>
+  <assembly alias="DevExpress.Utils.v16.1" name="DevExpress.Utils.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+  <data name="ParentAccTreeLookup.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v16.1">
+    <value>Combo</value>
+  </data>
+  <data name="ParentAccTreeLookup.Properties.NullText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TreeListColname.Caption" xml:space="preserve">
+    <value>اسم الحساب</value>
+  </data>
+  <data name="TreeListColname.Visible" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TreeListColname.VisibleIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TreeListLookUpEdit1TreeList.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="TreeListLookUpEdit1TreeList.Size" type="System.Drawing.Size, System.Drawing">
+    <value>400, 200</value>
+  </data>
+  <data name="TreeListLookUpEdit1TreeList.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;TreeListLookUpEdit1TreeList.Name" xml:space="preserve">
+    <value>TreeListLookUpEdit1TreeList</value>
+  </data>
+  <data name="&gt;&gt;TreeListLookUpEdit1TreeList.Type" xml:space="preserve">
+    <value>DevExpress.XtraTreeList.TreeList, DevExpress.XtraTreeList.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="ParentAccTreeLookup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>194, 20</value>
+  </data>
+  <data name="ParentAccTreeLookup.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;ParentAccTreeLookup.Name" xml:space="preserve">
+    <value>ParentAccTreeLookup</value>
+  </data>
+  <data name="&gt;&gt;ParentAccTreeLookup.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.TreeListLookUpEdit, DevExpress.XtraTreeList.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;ParentAccTreeLookup.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;ParentAccTreeLookup.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="EndAccLookup.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 202</value>
+  </data>
+  <data name="EndAccLookup.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v16.1">
+    <value>Combo</value>
+  </data>
+  <data name="EndAccLookup.Properties.Columns" xml:space="preserve">
+    <value>name</value>
+  </data>
+  <data name="EndAccLookup.Properties.Columns1" xml:space="preserve">
+    <value>الحساب الختامى</value>
+  </data>
+  <data name="EndAccLookup.Properties.NullText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="EndAccLookup.Size" type="System.Drawing.Size, System.Drawing">
+    <value>194, 20</value>
+  </data>
+  <data name="EndAccLookup.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;EndAccLookup.Name" xml:space="preserve">
+    <value>EndAccLookup</value>
+  </data>
+  <data name="&gt;&gt;EndAccLookup.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.LookUpEdit, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;EndAccLookup.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;EndAccLookup.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="EXIET.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 105</value>
+  </data>
+  <data name="EXIET.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="EXIET.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="EXIET.Text" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="&gt;&gt;EXIET.Name" xml:space="preserve">
+    <value>EXIET</value>
+  </data>
+  <data name="&gt;&gt;EXIET.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;EXIET.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;EXIET.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="SimpleButton2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>19, 77</value>
+  </data>
+  <data name="SimpleButton2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="SimpleButton2.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="SimpleButton2.Text" xml:space="preserve">
+    <value>تحديث</value>
+  </data>
+  <data name="&gt;&gt;SimpleButton2.Name" xml:space="preserve">
+    <value>SimpleButton2</value>
+  </data>
+  <data name="&gt;&gt;SimpleButton2.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;SimpleButton2.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;SimpleButton2.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="DelBt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>148, 77</value>
+  </data>
+  <data name="DelBt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="DelBt.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="DelBt.Text" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="&gt;&gt;DelBt.Name" xml:space="preserve">
+    <value>DelBt</value>
+  </data>
+  <data name="&gt;&gt;DelBt.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;DelBt.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;DelBt.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="SaveBt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 77</value>
+  </data>
+  <data name="SaveBt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="SaveBt.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="SaveBt.Text" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="&gt;&gt;SaveBt.Name" xml:space="preserve">
+    <value>SaveBt</value>
+  </data>
+  <data name="&gt;&gt;SaveBt.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;SaveBt.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;SaveBt.ZOrder" xml:space="preserve">
+    <value>7</value>
+  </data>
+  <data name="LabelControl3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>218, 206</value>
+  </data>
+  <data name="LabelControl3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>77, 13</value>
+  </data>
+  <data name="LabelControl3.TabIndex" type="System.Int32, mscorlib">
+    <value>14</value>
+  </data>
+  <data name="LabelControl3.Text" xml:space="preserve">
+    <value>الحساب الختامي</value>
+  </data>
+  <data name="&gt;&gt;LabelControl3.Name" xml:space="preserve">
+    <value>LabelControl3</value>
+  </data>
+  <data name="&gt;&gt;LabelControl3.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;LabelControl3.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;LabelControl3.ZOrder" xml:space="preserve">
+    <value>8</value>
+  </data>
+  <data name="LabelControl2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 179</value>
+  </data>
+  <data name="LabelControl2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>81, 13</value>
+  </data>
+  <data name="LabelControl2.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="LabelControl2.Text" xml:space="preserve">
+    <value>الحساب الرئيسي</value>
+  </data>
+  <data name="&gt;&gt;LabelControl2.Name" xml:space="preserve">
+    <value>LabelControl2</value>
+  </data>
+  <data name="&gt;&gt;LabelControl2.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;LabelControl2.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;LabelControl2.ZOrder" xml:space="preserve">
+    <value>9</value>
+  </data>
+  <data name="AddBT.Location" type="System.Drawing.Point, System.Drawing">
+    <value>214, 77</value>
+  </data>
+  <data name="AddBT.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 22</value>
+  </data>
+  <data name="AddBT.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="AddBT.Text" xml:space="preserve">
+    <value>اضافة</value>
+  </data>
+  <data name="&gt;&gt;AddBT.Name" xml:space="preserve">
+    <value>AddBT</value>
+  </data>
+  <data name="&gt;&gt;AddBT.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;AddBT.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;AddBT.ZOrder" xml:space="preserve">
+    <value>10</value>
+  </data>
+  <data name="AccNameTxt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>14, 151</value>
+  </data>
+  <data name="AccNameTxt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>194, 20</value>
+  </data>
+  <data name="AccNameTxt.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;AccNameTxt.Name" xml:space="preserve">
+    <value>AccNameTxt</value>
+  </data>
+  <data name="&gt;&gt;AccNameTxt.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.TextEdit, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;AccNameTxt.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;AccNameTxt.ZOrder" xml:space="preserve">
+    <value>11</value>
+  </data>
+  <data name="LabelControl1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>233, 154</value>
+  </data>
+  <data name="LabelControl1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>62, 13</value>
+  </data>
+  <data name="LabelControl1.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="LabelControl1.Text" xml:space="preserve">
+    <value>اسم الحساب</value>
+  </data>
+  <data name="&gt;&gt;LabelControl1.Name" xml:space="preserve">
+    <value>LabelControl1</value>
+  </data>
+  <data name="&gt;&gt;LabelControl1.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;LabelControl1.Parent" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;LabelControl1.ZOrder" xml:space="preserve">
+    <value>12</value>
+  </data>
+  <data name="GroupControl1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>375, 3</value>
+  </data>
+  <data name="GroupControl1.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="GroupControl1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>303, 530</value>
+  </data>
+  <data name="GroupControl1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="GroupControl1.Text" xml:space="preserve">
+    <value>تسجيل بنود الحسابات</value>
+  </data>
+  <data name="&gt;&gt;GroupControl1.Name" xml:space="preserve">
+    <value>GroupControl1</value>
+  </data>
+  <data name="&gt;&gt;GroupControl1.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.GroupControl, DevExpress.Utils.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;GroupControl1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;GroupControl1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="guid.Location" type="System.Drawing.Point, System.Drawing">
+    <value>104, 116</value>
+  </data>
+  <data name="guid.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 20</value>
+  </data>
+  <data name="guid.TabIndex" type="System.Int32, mscorlib">
+    <value>20</value>
+  </data>
+  <data name="&gt;&gt;guid.Name" xml:space="preserve">
+    <value>guid</value>
+  </data>
+  <data name="&gt;&gt;guid.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.TextEdit, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;guid.Parent" xml:space="preserve">
+    <value>GroupControl2</value>
+  </data>
+  <data name="&gt;&gt;guid.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="GroupControl2.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="TreeList1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
+    <value>Top, Bottom, Left</value>
+  </data>
+  <data name="TreeListColumn1.Caption" xml:space="preserve">
+    <value>الحسابات</value>
+  </data>
+  <data name="TreeListColumn1.Visible" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TreeListColumn1.VisibleIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TreeListColumn1.Width" type="System.Int32, mscorlib">
+    <value>326</value>
+  </data>
+  <data name="TreeList1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 23</value>
+  </data>
+  <data name="TreeList1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>353, 502</value>
+  </data>
+  <data name="TreeList1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;TreeList1.Name" xml:space="preserve">
+    <value>TreeList1</value>
+  </data>
+  <data name="&gt;&gt;TreeList1.Type" xml:space="preserve">
+    <value>DevExpress.XtraTreeList.TreeList, DevExpress.XtraTreeList.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;TreeList1.Parent" xml:space="preserve">
+    <value>GroupControl2</value>
+  </data>
+  <data name="&gt;&gt;TreeList1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="FixedTxt.Location" type="System.Drawing.Point, System.Drawing">
+    <value>156, 248</value>
+  </data>
+  <data name="FixedTxt.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 20</value>
+  </data>
+  <data name="FixedTxt.TabIndex" type="System.Int32, mscorlib">
+    <value>21</value>
+  </data>
+  <data name="&gt;&gt;FixedTxt.Name" xml:space="preserve">
+    <value>FixedTxt</value>
+  </data>
+  <data name="&gt;&gt;FixedTxt.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.TextEdit, DevExpress.XtraEditors.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;FixedTxt.Parent" xml:space="preserve">
+    <value>GroupControl2</value>
+  </data>
+  <data name="&gt;&gt;FixedTxt.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="GroupControl2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 3</value>
+  </data>
+  <data name="GroupControl2.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>Yes</value>
+  </data>
+  <data name="GroupControl2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>364, 530</value>
+  </data>
+  <data name="GroupControl2.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="GroupControl2.Text" xml:space="preserve">
+    <value>شجرة الحسابات</value>
+  </data>
+  <data name="&gt;&gt;GroupControl2.Name" xml:space="preserve">
+    <value>GroupControl2</value>
+  </data>
+  <data name="&gt;&gt;GroupControl2.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.GroupControl, DevExpress.Utils.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;GroupControl2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;GroupControl2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="treeListBand1.Caption" xml:space="preserve">
+    <value>treeListBand1</value>
+  </data>
+  <data name="treeListBand1.Name" xml:space="preserve">
+    <value>treeListBand1</value>
+  </data>
+  <metadata name="ImageCollection1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>164, 17</value>
+  </metadata>
+  <data name="ImageCollection1.ImageSize" type="System.Drawing.Size, System.Drawing">
+    <value>32, 32</value>
+  </data>
+  <data name="ImageCollection1.ImageStream" type="DevExpress.Utils.ImageCollectionStreamer, DevExpress.Utils.v16.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFpEZXZFeHByZXNzLlV0aWxzLnYxNi4xLCBWZXJzaW9uPTE2LjEu
+        NS4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI4OGQxNzU0ZDcwMGU0OWEMAwAAAFFT
+        eXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRv
+        a2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAAChEZXZFeHByZXNzLlV0aWxzLkltYWdlQ29sbGVjdGlvblN0
+        cmVhbWVyAgAAAAlJbWFnZVNpemUERGF0YQQHE1N5c3RlbS5EcmF3aW5nLlNpemUDAAAAAgIAAAAF/P//
+        /xNTeXN0ZW0uRHJhd2luZy5TaXplAgAAAAV3aWR0aAZoZWlnaHQAAAgIAwAAACAAAAAgAAAACQUAAAAP
+        BQAAAM0IAAACyQgAAIlQTkcNChoKAAAADUlIRFIAAAAgAAAAIAgGAAAAc3p69AAAAARnQU1BAACxjwv8
+        YQUAAAAgY0hSTQAAeiYAAICEAAD6AAAAgOgAAHUwAADqYAAAOpgAABdwnLpRPAAACFRJREFUWEfFl3lQ
+        Vdcdx8+759z79pVFcUFxQ+lonVpCndaxSdMZzCTa6UyamEzSsWprk45To5FFtseiwAMeO6ho1LRpTd1a
+        a4qaOJPFhQLKooN03HDJaInWEld47/36PU9okTyMaWfSPz4c5t7L+X5/v/P7nXNgRPR/hdVMjWVlY8eI
+        upkzSxpTk693v7Pt3uEli7rXx4wvqgiPsFSFh7NczlmVQWPpisLcCmcFgrNClbNSkK8KtgFjNcgSCvPi
+        nQffFeh0eC9YuUGPUWVFOt3UGrutdFdCQtfRhS/c3xY14lal4MeYd1TU5N/94KmD57dsJt/Hh8i/fy/1
+        bd9K55J+TX+Mn9XmtdnmujHhf2PAKwQr4nx0rdlcvWfWt653Jr9JXZ58en/Bgr5Km/WTQq7LYg1pqbd7
+        Gg4TnTxOgQN7KbDjbQpsrSLaUER961ZTy7y5vnKrZVMJF49loFS+g3geY0qFpla/N3PmnYtvrKB/lHrp
+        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
+</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>25</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>683, 538</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAYAMDAAAAAACACoDgAAZgAAACAgAAAAAAgAqAgAAA4PAAAQEAAAAAAIAGgFAAC2FwAAMDAAAAAA
+        IACoJQAAHh0AACAgAAAAACAAqBAAAMZCAAAQEAAAAAAgAGgEAABuUwAAKAAAADAAAABgAAAAAQAIAAAA
+        AAAACQAAAAAAAAAAAAAAAQAAAAEAAAAAAAD///8AOQIAADoCAAA0AgAAUhoJAJliRgDWm2wA7LiLAP7R
+        qQD/1bIA/+G7AP7XrgDWlWwAl2FDAEYKAACqbUgA7LiQAP/btwD/x5UA+bl1APqpYAD6nk0A9JlKAPSU
+        PAD/3LIAoWlHAMB9UgD/yJAA9Y83AO+VPQD6qVsA/8GQAMJ5TQCQWUEA/sulAPm+gwD0mkYA7485AO+L
+        MwDvj0IA+bh+APjHoQCHVTwAQAkAAOmLNADpjC8A6YYvAPnCkwBXHwwA8r2UAPSpbADjhjAA44ErAO6q
+        ZwDsvpUAXSYRAPLDmQDplUwA+MicAPv//wDpkUIAXSIRAOmLPQDefCcA3oc2AOyyiwDjjD8A44EnALpr
+        KQDSdykA57WIANGXaQDbfCUA0HknAMuMXwDun1kAzG4lAOKVWwCHUDwA7qptAL1vKwDin3AAw3kvAOKg
+        ZQC3aCgA15ddAIdYPABGEQAA2II2APP7/wB8RioA/+HXAI9XNACnZyQAkFg8AJdXKwCnXiQAjEwbAKZd
+        HACxZyQAm1MTAH05AwCHOQMAnFUcAPTcxgCSQwsAikQSAHw4AACbTBMA5HYiANJuKQCTSxMAei4AAJJK
+        CwDji0gA45VSAHAuAAD/5ssAplYcAHAnAAD6//AA7pRPALFfJABpIAAAh0EDAMxlJQB1MQMAXyAAAL1o
+        KwD4//8A2HctAPjNpwDGZyIAaygBAE0QAAD4xacA9tGxADoIAAByKAAA7al3AFYXAACJQwsA7bOBAMZv
+        IgDMeSUAgDoKAN13HgCJSgsA8r2PAJNTEwB1OAMAt28oAOSBIgCcXRwA74AfAO+AKQDviykA+okoAPqJ
+        MQD6lDEAgUMSAEQJAAD6lSgAnl4kAJVVHABsMQoAiksSAKhoLQBYIAEAjFMbAJZdIwCeZSQAZCkJAIFK
+        EgBkIgkAdzoSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMDBAMDBAMDAwAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAw+vprChoaGhoaGwpq8PAwMAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAA4qtoa6uYmKqqqWlqqpiYmJioa2KAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAOKpqFipaukqKiYmFFRUZiYqKykpWJirYoDAAAAAAAAAAAAAAAAAAAAAAAAAAAABIChYqWkqFFJmS4u
+        nqOjnp4um5mRmKikqqGAAwAAAAAAAAAAAAAAAAAAAAAAAACKpqelpKiRm56en6Ofn6CgoKCgoKCeLkmY
+        qKRipooAAAAAAAAAAAAAAAAAAAAAAw+ScJpekZkuLp6fn6CgoKCgoKCgoKCjni4uSZikpZIPAwAAAAAA
+        AAAAAAAAAAADD5JwmpiTmZubLi6en6CgoKCgoKCgoKCfni4um5lNXmihDwMAAAAAAAAAAAAAAACKknCa
+        mJOTmZmbLy6en6CgoKCgoKCgoKCfni4vm5uZkV5ooQ8AAAAAAAAAAAAAAAOXcGiYkJEwPDw8PDw8PDw8
+        PDw8PDw8PDw8PDw8PDCZk5FeaJIDAAAAAAAAAAAAA4aUaGSYkJU8PDw8PDw8PDw8PDw8PDw8PDw8PDw8
+        PDwwk5OQYZaGAwAAAAAAAAADh45wY2SYhTw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8k5GQkGhwjQMA
+        AAAAAAADZmpoY2FkmDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8PDw8kU2QkGRokgMAAAAAAASNfXBoY2F7
+        mDw8PDw8PDw8PDw8PHZNXDw8PDw8PDw8PDw8TZCQmGRjcIAEAAAAAANmjm1laGNhZDw8PDw8PDw8PDw8
+        PExNjzw8PFFRUVFRPDw8TZCYmGRhZY4DAAAAA4dnanJtZXdhYTw8PDw8PDw8PDw8XE1NNTw8PFFRUVFR
+        PDw8TYWYZHtjaHCNAwAAA39nfWpwbWh3YTw8PDw8PDw8PDw8jE1NTRk8PFFRUVFRPDw8TZiYZGFjaHB/
+        AwAAimZnfWpybWh3YTw8PDw8PDw8PDx5Rk1NTTY8PDw8PDw8PDw8TZiYYWF3aG1qigAAh2ZnfWpybWh3
+        YYg8PDw8PDw8PDwITU1NTUY8PDw8PDw8PDyJfph7YXd3ZW1qhwAEgGZnfWpybWh3YVF5PDw8PDw8PDyD
+        TU1NTU0jPDw8PDw8PHmDhZh7YXdobXBqhgQDhmZnfWpybWV3YWFOPDw8PDw8PDtNTU1NTU10PDw8PDw8
+        PFRNfph7YXdobXBqfwMDi2ZnZ2pqbWV3mFFNdAs8PDw8PEFNTU1NTU1NeTw8PDwLOk1NTZh7YXdobXBq
+        ZgMDf2ZnZ2pqaGGYUU1NRm5Mdjw8DE1NTU1NTU1NMjw8C3RNTU1NTU2YYXdobXBqZwMDcWZnZ3JjZJiY
+        UU1NRm5ubk4Lc0M7XFpaXDtDQwt0TU1NTU1NTU1NmGFobW1qagMDZmZnbWFhmJhRTU1Kbm5GRkZGiDw8
+        PDw8PDw8O29NTU1NTU1NTU1NTVFhZW1qcAMDZmdoYWGYmFFNTU1GRkZGRkYLPDw8AQEBATw8PGlNTU1N
+        TU1NTVFRUVGYZGVqawMDYmNhYWSYUVFNTUZGRkpKSjs8PDw8AQEBAQE8PDw7TU1NUVFRUVFRUVGYmJhl
+        YgMDYGFhXpiYUU1NSkpKSkpNQzw8PDw8AQEBATw8PDw8QVFRUVFRUVFRUZiYmJiYYAMEXV6YmJhRTU1K
+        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
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC
+        AgICAgIAAAAAAAAAAFxsbW5vcHFybFwAAAAAAGFiY2RlZmdoaWprYQAAAFxdXg8PDw8PDw8PX2BcAABY
+        WQ8PDw8PDw8PDw9aWwBSU1QPDw9VTk5VEBAPVlcDAklKSw9MTU5OTUwPT1BRAgI9Pj9AQUJDQ0JERUZH
+        SAICMzQ1NjcPDw8PODk6OzwCAissLS0uDw8PDy4vMDEyAgMiIyQlJiYmJiYmJygpKgMAGhscHQ8PEA8P
+        Dx4fICEAAAMUFRYPEBAQDw8XGBkDAAAAAwwNDg8QDw8REhMDAAAAAAADBAUGBwgJCgsDAAAAAAAAAAAC
+        AgICAgIAAAAAAPgfAADgBwAAwAMAAIABAACAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAEAAIAB
+        AADAAwAA4AcAAPgfAAAoAAAAMAAAAGAAAAABACAAAAAAAIAlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAzBAAVOAIAVzcDAJE4AwC2NwMA3jYCAOg3AwD9NwMA/TYCAOg3AwDeOAMAtjcDAJE4AgBXMwQAFQAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAA2AAAQNwMAajcDAMdBCgD/XSIG/3E0Dv95PBH/fUES/35EEv9+RBH/fkQR/35EEv99QhL/ej4S/3I1
+        D/9fIwj/QgoA/zcDAMc3AwBqNgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAOwIAGTcDAJE8BQDzYycJ/31AFP+ERxb/hUgX/4dMGP+KThj/jVEb/49SG/+RVB3/kVMd/49S
+        HP+NUhv/i1Aa/4pNGv+HSxj/hkoX/39BFf9lKAr/PAUA8zcDAJE7AgAZAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAEkcAAQ3AgB2OwUA9WstC/+ERxb/i00Y/5FTHv+YXCL/nV8m/6VmKf+rayz/tW4q/7lw
+        Kf+7dCn/u3Qp/7tyKf+2cCn/sG0q/6hoKv+iYyj/nF4m/5NXIf+MUBv/hkoX/2ksCv87BQDzNwIAdkkc
+        AAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAANgUAIzYDAM1ZHAP/gEIS/4tMGP+XWSD/oWIn/6trLP+/dCn/2Hwj/+eD
+        Iv/viCT/9Ywp//aNKf/4kCr/+ZAp//eOKf/2jij/8Ikm/+qEJP/ggCL/xnco/7VuKv+kZSn/mlwj/49R
+        Gv+DRBX/Wh0D/zgDAMs2BQAjAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3AABROwUA8W8wCf+HSBX/llYc/59gJP+tayr/0ngk/+qE
+        I//2jSn/+I4s//mPLf/5kCz//I8t//yPLf/8kC3//JIt//yQLf/8ki3//JIt//mSLv/8ki7/+I8q/++I
+        JP/agCP/tXAq/6VlKf+aWiH/ikwX/3M0DP87BQDxNwAAUQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADcDAGU/CQD9ejsM/49NFv+bWh7/pWUn/8h2
+        Jv/pgiH/74ck//GIJ//2jCj/+I4t//yPLv/8kC7//JIv//ySMP/8kC///ZIu//2TL//9ky///pQv//6T
+        L//9ki7/+ZAs//eNKf/1jCn/8Ick/9l8Iv+wayn/oWAk/5NTG/9+Pg//PwoA/TcDAGUAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAANwMAZUMLAP9/Pwv/klAX/5xa
+        Hv+0ayj/3Xog/+l+Hv/sgSH/74Qj//KGKP/1iSn/+Ioq//mPL//+kzD//5Qy//+SMv/+kzP//pQy//6U
+        M//+lDL//pQz//6UMP/8kC//+I4t//eNKv/1iSj/8Ycm/++EIv/pgSD/w3Im/6NjJP+ZVx3/g0EQ/0MM
+        AP83AwBlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA3AABRPgkA/X48
+        Cv+SUBX/nFoe/7ttJv/VdiH/3Xgg/+V8Hv/pgCH/7IIk//CDJv/yiCj/9ows//mNL//9jzD//5I0//+U
+        Nv//lDX//5Q0//+WNf//lDX//5U1//+SMv/8kDD/+Ywt//eJKf/yiCj/8YYm/++EIv/sgSH/534e/811
+        JP+kYyT/mVcd/4FBD/8/CQD9NwIATwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADsE
+        ACQ7BADxeDUF/5FNFP+bWBz/umsk/8tvI//SciH/+MCS//v////7////+/////v////7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///9xZT/5Xwe/996IP/OdSP/pWIk/5hWG/9+PAz/OwQA8TsEACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAASRwABDcDAMxoKAL/jEgP/5lUF/+vZSb/vGok/8JuJP/zvY//+/////v////7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///7////+/////v////7////+cOT/9t4IP/VdiH/y3Aj/6NfIf+WUhf/bSwG/zcDAMpJHAAEAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAANwMAdE8UAP+GQQr/k00S/6hfIP+vZCT/t2Yk/79rJP/7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///7////+/////v////7////+/////v////7////+////9l2If/SciH/y3Aj/79sI/+fWR3/kUwS/1MX
+        AP83AwB0AAAAAAAAAAAAAAAAAAAAAAAAAAAzAgAYOQQA83g0A/+NRg7/n1YY/6hdHv+rYiP/sGUm/7tp
+        Jv/7////+/////v////7////+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////v////7////+////9R0Iv/LbyP/xW4j/79s
+        JP+uZSb/mVMY/4E8Cv87BADzMwIAGAAAAAAAAAAAAAAAAAAAAAA2AgCUWRoA/4Y/Bv+VSxD/oVYY/6Ra
+        G/+oXiH/rmIk/7VlJv/7////+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///+4Mj/zW8m///p1P/7////+/////v////7////+/////v////7////+/////v////7////+////9Jw
+        Iv/LbyP/wm0j/7xpJP+zZib/pFwe/5JMEv9dHQD/NgIAkgAAAAAAAAAAAAAAADYAABA5BADzezUA/4tB
+        Bv+YTA//nFAV/6FWGv+lWR3/q14j/7BjJv/7////+/////v////7////+/////v////7////+/////v/
+        ///7////+/////v////nnF//zW8m/++wgP/7////+/////v////Cayb/wmsm/8JrJv/Cayb/wmsm//v/
+        ///7////+////89vI//GbST/vWok/7dmJP+vZCb/qV8h/5tSFv+FPwr/OQQA8zYAABAAAAAAAAAAADcD
+        AGtPEgD/hDoA/49CCP+VSA7/mU0S/51SF/+iVxv/p1oh/6tgJP/7////+/////v////7////+/////v/
+        ///7////+/////v////7////+//////q2v/OcCf/zW8m/958MP//6vP/+/////v////Cayb/wmsm/8Jr
+        Jv/Cayb/wmsm//v////7////+////8xtI//Bayb/u2gm/7NkJv+tYiP/qF4g/59XGP+TSA//VRcA/zcD
+        AGsAAAAAAAAAADgDAMtsJwD/hDoA/4tABf+RRQr/l0oQ/5tOFf+fUxj/pFgd/6ldI//7////+/////v/
+        ///7////+/////v////7////+/////v////7////+////+yqdf/Nbyb/zW8m/81vJv/9277/+/////v/
+        ///Cayb/wmsm/8JrJv/Cayb/wmsm//v////7////+////8ltJP+/aSb/t2Yk/69jJ/+qXiL/pVoe/6FU
+        GP+XTA//dzAE/zgDAMsAAAAAMgQAFjsFAP9/NQD/hjsA/4tABf+QRQr/lkgP/5lNFP+eUhj/olYc/6hc
+        Iv/7////+/////v////7////+/////v////7////+/////v////7//////Tn/9N0KP/Nbyb/zW8m/81v
+        Jv/qomr/+/////v////7////+/////v////7////+/////v////7////+////8VrJv+6aCb/tGMm/6tf
+        JP+nXCH/o1gb/59TGP+YTBD/jUQK/zwGAP8yBAAWNwIAWEoPAP+ANgD/hjsA/4o/Bf+QRAn/lkgP/5lN
+        Ev+eUhj/olYc/6hcIv/zyav/+/////v////7////+/////v////7////+/////v////7////8LeJ/81v
+        Jv/Nbyb/zW8m/81vJv/XdSf///r1//v////7////+/////v////7////+/////v////7////+c+u/8No
+        Jv+6ZSb/r2In/6teJP+lWSD/olYb/51RFv+YSxD/kUUK/08UAP83AwBWNgIAklwbAP+ANgD/hjoA/4o/
+        Bf+QRAn/k0cO/5lNEv+eUhj/olYc/6daIf+9aiz///Xp//v////7////+/////v////7////+/////v/
+        ////+vP/3Xot/81vJv/Nbyb/zW8m/81vJv/Nbyb/+M6q//v////7////+/////v////7////+/////v/
+        ////9un/3XUs/8JoJv+3ZSf/r2An/6ldI/+kWB7/n1MY/5pOFf+XSg//kUYL/2YjAP82AgCSNwMAuWci
+        AP+ANQD/hToA/4o/BP+PRAn/k0cO/5lNEv+dURf/olYc/6daIf+rXyT/45he//v////7////+/////v/
+        ///7////+/////v////2xJ7/zW8m/81vJv/Nbyb/zW8m/81vJv/Nbyb/5ZVT//v////7////+/////v/
+        ///7////+/////v////qnGX/zmwk/8NpJv+3ZSf/r2An/6ldI/+kWB7/n1MY/5pOFf+XSxD/kUYL/3Qu
+        Av83AwC3NwMA33EqAP9/NQD/hDoA/4k+BP+PRAn/k0cO/5hMEf+dURf/o1ge/7BjJ//Bayf/y24n/+aT
+        U///3cT/+/////v////7////+//////q8//ggzr/zW8m/81vJv/Nbyb/zW8m/81vJv/Nbyb/znAn///0
+        5v/7////+/////v////7/////t7E/+qUVv/VcCT/z24m/8drJ/+6ZSf/r2In/6ldI/+kWB7/n1Qa/5tQ
+        Ff+XSxD/kUYL/4M5Bf83AwDfNwMA6XMsAP9+NAD/hDkA/4k+BP+PQgj/kkYM/51SF/+qXyT/tmYo/79q
+        J//GbCj/zm4n/9lyJP/gdST/7ZlY///gxf/7////+/////vUs//Nbyb/zW8m/81vJv/Nbyb/zW8m/81v
+        Jv/Nbyb/zW8m//K/lf/7////+/////7cxP/nk1P/1XAk/9NwJv/Tbyb/028m/89vJv/Lbif/tWUn/6pe
+        I/+kWSD/oVQa/5tQFv+XSxD/kkYM/4Y7Bv83AwDpNwMA/XkvAP9+NAD/hDkA/4k+A/+TRw7/o1og/65j
+        KP+0ZSj/vGko/8NrJ//Lbif/03Am/9p0JP/gdST/4HUk/990I//pllf//93E/+SOS//hh0H/88Oc///p
+        1v//+u////rv///p1v/zw5z/4YdB/+CGQP/+3MT/5pNS/9FwJv/Rbyb/z28m/89uJv/Obif/zG0m/8xt
+        Jv/Jbib/yW4m/7toJ/+pXSP/oVQb/5tQFv+YSxD/kkYM/41CCP83AwD9NwMA/YA5AP9+NAD/hDoA/5lO
+        FP+nXiL/qmIn/7BlKP+3aSj/v2sn/8ZtKP/Obyf/1HIm/910JP/ddCT/2nUk/9p1JP/ZdCT/3Xcn//fG
+        oP//6vP/+/////v////7////+/////v////7/////+rz//bEoP/TcSf/zm4n/81uJv/Nbib/y24n/8lu
+        Jv/Jbib/x20n/8dtJ//HbSf/xWwn/8VsJ/+/aif/ql4k/51RF/+YTBH/kkYM/5VNFf83AwD9NwMA6Xo0
+        AP+EOgD/n1cb/6deIv+pYib/rmUo/7RoKP+8aij/wm0o/8tvJ//ScSf/2XQk/9l1JP/XdSb/13Qm/9d0
+        Jv/bdib//t7F//v////7////+/////v////7////+/////v////7////+/////v////93ML/zXAo/8du
+        J//Hbif/x20n/8VtJ//FbSf/w20n/8NsJ//CbCf/wWwn/8FrJ//Bayf/uWko/65jKP+bUBb/k0cO/41F
+        Ev83AwDpNwMA34xLGv+hWR7/pV4i/6liJv+uZCj/tGgo/7pqKP/AbCj/x24n/85wJ//VdCf/13Qm/9d0
+        Jv/Ucib/1HIm/9NyJv/3xp//+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///7////88Oe/8VtJ//FbSf/wm0o/8JsKP/CbCf/wmsn/8JrJ/+/ayf/v2sn/7xqKP+8aij/vGko/7lp
+        KP+uZCj/mlAV/5BNHv83AwDfNwMAt5lcL/+nXyP/qWIm/6tlKP+0aCj/uWoo/8BrKP/Gbij/y3An/9Ry
+        Jv/XdCb/1HIm/9RyJv/Scif/0nEn/+GHQP//6vP/+/////v////7////+/////v////7////+/////v/
+        ///7////+/////v////7///////w/9uBOv/CbCf/wmwn/8BrKP/Aayj/v2sn/7xqKP+8aij/vGoo/7pq
+        KP+6aSj/uWko/7lpKP+2aSj/rmQo/5NUKv83AwC3NgIAkpVaOP+pYyb/rWUo/7FoKP+3aSj/vWwo/8Ju
+        KP/LcCf/0nIn/9R0Jv/Scif/0nIn/9JyJ//Pcif/znEn//XDmv/7////+/////v////7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////G+lf/AbCj/wGwo/8BsKP+8ayj/vGso/7xq
+        KP+6aij/umoo/7ppKP+5aSj/tmko/7ZpKP+2aCj/tmgo/5ZdO/82AgCSNwMAVntFLP+waCn/s2gp/7dq
+        KP+8bCj/wm4o/8hwJ//Ocif/0nQn/9J0J//Scif/z3In/89yJ//OcSf/znEn///q1//7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////v////7////+//////o1f/AbCj/vGso/7xr
+        KP+8aij/umoo/7pqKP+6aSj/t2ko/7dpKP+3aSj/tmko/7VpKP+0aCj/t2ko/31GLv83AwBWMgQAFkoS
+        BP/UgDn/t2oo/71tKP/Bbij/yHAn/85yJ//UdCb/0nQn/9J0J//Pcif/znIn/85xJ//OcSf/znEn///5
+        8P/7////+/////v////7////+/////v////7////+/////v////7////+/////v////7////+//////5
+        8P+9bCj/vGso/7trKP+7ayj/umoo/7pqKP+3aSj/t2ko/7ZpKP+2aSj/tWko/7RpKP+zaSn/0344/0oS
+        BP8yBAAWAAAAADgDAMvJgEr/vW0o/8NvKP/JcSj/znIn/9R1Jv/SdSf/0nQn/9J0J//Pcif/z3In/85x
+        J//McSj/vW0o/71tKP+9bSj/vW0o/71tKP+9bSj/vW0o/71tKP+9bSj/vW0o/71tKP+9bSj/vW0o/71t
+        KP+9bSj/vW0o/71tKP+9bSj/vWwo/7xsKP+7ayj/u2so/7lqKf+5ain/t2ko/7dpKP+2aSj/tWko/7Vp
+        KP+zaSn/yH1I/zgDAMsAAAAAAAAAADcDAGuMWED/03gs/8lyKP/Pcif/1XUn/9J1J//SdSf/0nUn/9J1
+        J//PdCf/z3Qn/85yJ//Ocif/zHIn//v////7////+/////v////7////+/////v////7////+/////v/
+        ///7////+/////v////7////+/////v///+/bSn/vWwo/71sKP+7bCj/u2so/7prKP+5ayn/t2oo/7Vq
+        Kf+1aSj/tWko/7VpKP/BcC3/ilc//zcDAGsAAAAAAAAAADYAABBDCwDz4Jtj/890J//Vdif/1XYn/9N2
+        J//Tdif/0nUn/9J1J//PdCj/z3Qn/890J//Ocif/zHQo//v////7////+/////v////7////+/////v/
+        //+9bSj/vW0o//v////7////+/////v////7////+/////v///+/bin/vW0o/71tKP+7bCj/u2wo/7pr
+        KP+6ayj/uWsp/7dqKP+3aij/tWoo/7VqKP/ZlF3/QwsA8zYAABAAAAAAAAAAAAAAAAA2AgCSqm1J/9+D
+        Nv/Vdyf/1Xcn/9V3J//Vdif/03Yn/9N2J//SdSf/0nUn/891J//PdSf/zXUo//v////7////+/////v/
+        ///7////+/////v///+9bSj/vW0o//v////7////+/////v////7////+/////v////Abij/v20p/79t
+        Kf+9bSj/u20p/7tsKP+7bCj/umwo/7lsKf+3ayj/t2so/8l2Lv+eaEf/NgIAkgAAAAAAAAAAAAAAAAAA
+        AAAzAgAYRAwA8+WndP/ZeCf/2Xgn/9l4J//ZeCf/1Xcn/9V3J//Tdif/03Yn/9N2J//Tdif/z3Uo//v/
+        ///7////+/////v////7////vW0o/71tKP+9bSj/vW0o/71tKP+9bSj/+/////v////7////+/////v/
+        ///Bbyj/wW8o/8FvKP/Bbyj/wW8o/8BuKP/Abij/v24p/79uKf+9bSj/vW0o/92fbP9DCwDzMwIAGAAA
+        AAAAAAAAAAAAAAAAAAAAAAAANwMAdIlWPP/qoF//23om/9t6Jv/ZeCf/2Xgn/9l4J//VeCf/1Xcn/9V3
+        J//Vdyf/03cn//v////7////+/////v////7////vW0o/71tKP+9bSj/vW0o/71tKP+9bSj/+/////v/
+        ///7////+/////v////Jcij/yXIo/8lyKP/Hcij/x3Io/8dxKP/HcSj/xnEo/8ZxKP/FcCn/4ZhY/4VR
+        OP83AwB0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASRwABDcDAMrRkmj/5I9C/918J//deyf/3Xsn/917
+        J//deyf/3Xsn/9l6J//Zeif/2Xon//v////7////+/////v////7////+/////v///+9bSj/vW0o//v/
+        ///7////+/////v////7////+/////v////PdSj/z3Uo/891J//PdSf/z3Un/811KP/NdSj/zHUo/8x1
+        KP/dhzz/zI1k/zcDAMpJHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADsEACRCCgDx6bSK/+WK
+        PP/hfij/4X4o/+B+KP/gfij/4H4o/+B9J//gfSf/330n//v////7////+/////v////7////+/////v/
+        //+9bSj/vW0o//v////7////+/////v////7////+/////v////ZeCf/2Xgn/9d4J//XeCf/1Xcn/9V3
+        J//Vdyf/1Xcn/9+DNv/msYj/PgkA8TsEACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAA3AgBPVBwK/fG9k//pjT//5YIt/+WCLP/lgiz/44Es/+OBLP/jgSz/44Eq//v////7////+/////v/
+        ///7////+/////v////7////+/////v////7////+/////v////7////+/////v////ffCb/33wm/998
+        Jv/ffCb/3Xwn/918J//dfCf/4YY2/+26kP9RGgn9NwIATwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAANwMAZV8nFP/1w5r/7JhL/+eGL//nhi//54Yu/+eGLv/nhi7/5oQv//vK
+        nv/7////+/////v////7////+/////v////7////+/////v////7////+/////v////7////+/////vL
+        n//jgSr/44Eq/+GAKf/hgCn/4YAp/+GAKf/pkkb/8b+W/10kEv83AwBlAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADcDAGNWHgz98L2U//Wsa//riTP/6oky/+qJ
+        Mv/qiDL/6ogy/+qIMv/qiDD/6ogw/+mHMP/phzD/6Ycv/+mHL//nhi//54Yv/+eGL//nhi//54Yu/+eG
+        Lv/nhi7/5oQv/+aEL//mhC3/5oQt/+aDLf/mgy3/5YMt//CqaP/rupP/URsJ/TcDAGMAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA2AwBNQgoA8dic
+        cP/8yJb/8ZlI/++NNf/tjDX/7Yw1/+2MNf/tjDX/7Yw1/+2KNP/tijT/64o0/+uKNP/rijP/64oz/+uJ
+        M//riTP/6oky/+qJMv/qiTL/6ogy/+qIMv/qiDD/6ogw/+mHMP/skkT/+cOS/9SZbP8+CQDxNgMATQAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAANgUAIzgDAMuQXEH/+8qi//y9g//ylkb/8Y85//CPOP/wjzj/8I84//CPOP/wjzj/8I42//CO
+        Nv/vjjb/7442/++NNf/vjTX/7401/++NNf/tjDX/7Yw1/+2MNf/tjDX/8JNB//i5gP/3yaD/ilY8/zgD
+        AMs2BQAjAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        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
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAADUEAC05BADrcTIJ/5FSGf+sair/2Xoj/++GJP/1iyr/+Y8s//yR
+        MP/8kTD//JIw//2UL//9lC///ZQw//2UL//5kCz/9Ysn/+iCIP+6cin/l1ge/3U2Df85BADrNQQALQAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7AQAiOQQA63Y1Cf+XVhv/uW4n/916IP/pgCD/7oQk//OJ
+        Kf/3jCz//ZEw//+VNf//lDX//5Q1//+WNf//lDP//JIx//eOLP/ziin/74gl/+qDIP/LdiX/n14h/3s7
+        Df85BADrOwEAIgAAAAAAAAAAAAAAAAAAAAAAAAAAJAAACDcEANNrKwb/llMX/7RpJv/NciP/3Hcg/+V8
+        H//tgCX/8YQn//aLLP/6jjH//5I2//+aOf//lzn//5g5//+WNv/8kTH/94wt//OGKv/vhCT/6X8h/+R8
+        Hv/KcyX/oFwg/3ExCP83BADTJAAACAAAAAAAAAAAAAAAAAAAAAA3BACJVRoA/49MEf+pYSP/uGom/8Zu
+        Jf/nlEv///zt//v////7////+/////v////7////+/////v////7////+/////v////7////+//////6
+        7//xnVP/33kg/9J0If++biX/mVYa/1seAf83AgCHAAAAAAAAAAAAAAAAOwEAIjwHAPuBPQj/n1YZ/6hf
+        IP+vZib/v2om///68f/7////+/////v////7////+/////v////7////+/////v////7////+/////v/
+        ///7////+//////87f/YdiP/y3Ak/8NtJP+uZiX/jUcR/z0HAPs7AQAiAAAAAAAAAAA2BACaXx8A/49G
+        DP+dUxf/pVoe/61gJf+4ZyX/+/////v////7////+/////v////7////+//////jzP//48z/+/////v/
+        ///7////+/////v////7////+////9VzI//GbiX/vWol/69mJf+gWBr/ZiYC/zYEAJoAAAAAMAgADDkE
+        APV+NwD/k0YL/5lNEv+gVRn/plsg/61iJ//7////+/////v////7////+/////v////7////6qNp/+qj
+        af/7////+////8NrJv/Dayb/w2sm//v////7////0G4k/8NqJf+0Zif/rGEk/6VbHf+LQwz/OQQA9TAI
+        AAw3AgBYSxAA/4U7Af+OQgj/lkkP/5tQFf+iVh3/q18k//v////7////+/////v////7////+//////1
+        5//Scyf/0nMn///15//7////w2sm/8NrJv/Dayb/+/////v////LbSX/vWcm/7FkJv+nXCH/olYa/5dN
+        Ef9PFAD/NwIAWDcCAJ5gHgD/hDsA/41CB/+USA7/mk8V/6JWHf+pXiT/+/////v////7////+/////v/
+        ///7////87qM/81wJv/NcCb/87qM//v////7////+/////v////7////+////8ZqJv+6Zib/rGAl/6VZ
+        Hv+fUxn/mEwP/2kmAf83AgCeOQQAy20oAP+EOgD/jUEH/5NHDf+aTxX/olYd/6leJP/2zK3/+/////v/
+        ///7////+////////P/efTH/zXAm/81wJv/efTH////8//v////7////+/////v////70bH/yWsm/7hm
+        J/+rXyX/o1ge/5xQF/+WSg//fTUF/zcEAMk3BADpdSwA/4M6AP+LQQb/k0cN/5tQFf+oXCP/u2gn/9t6
+        L///9+r/+/////v////7////+tOx/81wJv/NcCb/zXAm/81wJv/607H/+/////v////7//////rs/+F8
+        M//NbSb/umcn/6xgJv+lWR//nVIY/5dKD/+HPAf/NwQA6TcEAP17MgD/gzoA/4pABv+cUhj/rGIn/7lp
+        Kf/FbCf/0XEm/+SFPP/8zKf////8//v////vtIT//d7D///78P//+/D//d7D/++0hP/7///////8//nK
+        pf/hgjj/z24n/81uJv/Lbif/u2gn/6dbIf+fUxn/l0wR/45DCf83BAD9NwQA/YQ9Bv+JPgP/oVke/6tk
+        J/+0aCn/wGsp/8twJ//XdCb/3XYl/9t2Jf/khj7//+nT//v////7////+/////v////7////+//////q
+        1//hhT//y24n/8duJ//Hbif/xm0p/8VsJ//Dayf/vWkp/6VaIP+XTBH/lk4X/zcEAP03BADpkE0a/6Ve
+        If+pYif/smcp/7pqKf/Gbin/0XIm/9d0Jv/Wcyf/1XMm/+mdYv/7////+/////v////7////+/////v/
+        ///7////+////+ebXf/Fbif/xWwn/8NsJ//Dayf/wGsp/8BqKf+9ain/uWkp/6dcI/+UTx3/NwQA6TcE
+        AMmnaDf/qWQm/69nKf+5air/w20p/8xyJ//VdCb/0nMn/9JzJ//Rcib//9/F//v////7////+/////v/
+        ///7////+/////v////7/////d7D/8NsJ//Aayn/wGsp/71qKf+9ain/umkp/7lpKf+3aSn/t2kp/6dn
+        N/83BADJNwIAnqBlP/+xaCr/uGop/8NtJ//Kcin/1XQm/9JzJ//Scyf/0XMm/89yJ////vH/+/////v/
+        ///7////+/////v////7////+/////v/////+vH/wGwp/71rKf+9ayn/vWop/7lqKf+4aSn/t2kp/7Vp
+        Kf+0aCn/oWVB/zcCAJ43AgBYf0ky/8dzLf/Bbin/y3In/9J0J//SdCf/0nMn/9BzJ//Pcyf/xnAp/75t
+        Kf++bSn/vm0p/75tKf++bSn/vm0p/75tKf++bSn/vm0p/75tKf++bSn/vWsp/7prKf+6ain/uWop/7hq
+        Kf+1aSn/tWkp/8FuLf9/SjL/NwIAWDAIAAw9CAD12ZFU/8xzJ//SdCf/0nYn/9J2J//QdCn/0HMn/89z
+        J//Mcin///3z//v////7////+/////v////7////+/////v////7//////rx/75tKf+9bCn/u2wp/7pr
+        Kf+4ain/uGop/7VpKv+1aSn/14xQ/z0IAPUwCAAMAAAAADYEAJq7d03/3n8v/9Z4J//Wdyf/0nYn/9J2
+        J//QdCn/0HQn/9B0J//7////+/////v////7////vm0p//v////7////+/////v////7////wG4p/79t
+        Kv++bCn/u2wp/7trKf+5ayr/uWoq/8RyLf+3c0v/NgQAmgAAAAAAAAAAOwEAIkwUBvvpqnX/2Xkn/9l5
+        J//WeCf/03gn/9N3J//Tdyf/0HYp//v////7////+////75tKf++bSn/vm0p//v////7////+/////v/
+        ///BcCn/wXAp/8FwKf/Abin/wG4p/79uKv++bSn/4qNt/0sTBfs7AQAiAAAAAAAAAAAAAAAANwIAh5Rg
+        Rf/uqG3/3Hwm/9l6J//Zeif/13kn/9d5J//WeCf/+/////v////7////+////75tKf/7////+/////v/
+        ///7////+////8x2Kf/MdCn/zHQp/8p0Kf/KdCn/ynQp/+iiZv+PXEP/NwIAhwAAAAAAAAAAAAAAAAAA
+        AAAkAAAINwQA09CWbP/toVz/4n8p/+J/Kf/hfyn/4X4n/+F+J//7////+/////v////7////+/////v/
+        ///7////+/////v////7////2Xon/9l5J//XeSf/13kn/9Z4J//nmlX/zZFo/zcEANMkAAAIAAAAAAAA
+        AAAAAAAAAAAAAAAAAAA7AQAiOwUA696nfv/xrm//54Ut/+eFLf/nhC3/5YQt//e/jP/7////+/////v/
+        ///7////+/////v////7////+/////W8iv/ifyn/4n8p/+F/Kf/hfif/7qlr/9mje/87BQDrOwEAIgAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1BAAtPAYA69aab//7xZD/7ZE//+uKM//qijL/6oky/+qJ
+        Mf/qiTH/6Ygx/+mIMP/piDD/6IYw/+iGMP/ohjD/6IYv/+eFMP/nhS3/6Ys4//nAjP/Tl2//OwUA6zUE
+        AC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1AQAhNwQA0ZplRv/90aj/+7h6//GX
+        Q//wjzf/7483/++ONv/vjjb/7442/+6MNv/ujDb/7ow2/+6LNf/uizX/7ZE///e0df/6zqj/l2JF/zcE
+        ANE1AQAhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkAAAINwIAh04W
+        B/vKiV///9ev///Ik//8tnP/+aRW//acSP/0lD3/85I8//SbR//3pFf/+7Jx///Ik//906v/x4Zd/00W
+        Bvs3AgCHJAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAANQEAITcEAJxBCwD1kF5D/9udcv/2xZv//9ev///jvf//473//9ev//XEm//XnG//j1tB/0EL
+        APU2BACaNQEAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAADAIAAw5AgBXNgQAmjcEAMc2AgDoNwQA/TcEAP02AgDoNwQAxzYE
+        AJo5AgBXMAgADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/8A///4AB//4A
+        AH/8AAA/+AAAH/AAAA/gAAAHwAAAA8AAAAOAAAABgAAAAYAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAIAAAAGAAAABgAAAAcAAAAPAAAAD4AAAB/AAAA/4AAAf/AAAP/4AAH//gAH///AP/ygA
+        AAAQAAAAIAAAAAEAIAAAAAAAQAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOQYALDkF
+        AJE5BQDVOQUA8jkFAPI5BQDVOQUAjzkGACwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABLDQAGOgMAlkQN
+        AP19PRT/llkh/6FiJ/+iYyf/mVwk/4BBFf9EDQD9OgMAlksNAAYAAAAAAAAAAAAAAABLDQAGOQMAvWIl
+        Bf+mZSn/54Eg//mRK//+ki///pMw//uSL//uhiP/rGkr/2MmBv85AwC9Sw0ABgAAAAAAAAAAOgMAll0g
+        Af/quov//P////z////8/////P////z////8/////P////z////wv4//YiQF/zoDAJYAAAAANgMAKEAI
+        AP2UThP//P////z////8/////P////z////8/////P////z////8/////P///6FdH/9BCwD9NgMAKDgF
+        AJBfHwD/lkoP//z////8/////P////vTsP/PcSb/z3Em//vTsP/EbCb/xGwm//z///+qYSH/ayoD/zgD
+        AI45BQDVdS0A/5JIDP/ho3T//P/////46v/eey3/z3Em/89xJv/eey3///jq//z////sq33/pFcd/4Q8
+        Cf85BQDVOQUA8341AP+USQ7/q2El/+eSUf/omFf/9sGW///16f//9en/9sGW/+mYWv/ol1n/w2sn/6RZ
+        Hv+PRQz/OQUA8zkFAPOSTRT/rGQn/8RuJ//cdSX/9sGV//z////8/////P////z////zvZL/xm0n/8Rs
+        J/++aCn/mVQd/zkFAPM5BQDVpWQx/75tKf/UdCf/1HQn///25v/8/////P////z////8//////bm/75r
+        Kf+8ayn/uGkp/6pmMv85BQDVOAMAjpVdN//QdSf/1HUn/9F0J/+/bin/v24p/79uKf+/bin/v24p/79u
+        Kf+9bCn/uWsp/7dpKf+SWTX/OAMAjjYDAChUHQv94ItC/9d5J//VeCf//P////z////EbCb//P////z/
+        ///8////w3Ep/8JvKf/VgDf/URgH/TYDACgAAAAAOAMAlI5ZO//pkkT/44Eq//z////EbCb/xGwm/8Rs
+        Jv/8/////P///9t7J//jij3/jFU3/zgDAJIAAAAAAAAAAEsNAAY4AwC7k2BD//KoZv//893//P///8Rs
+        Jv/8/////P/////x2v/vpGH/kV1B/zgDALtLDQAGAAAAAAAAAAAAAAAASw0ABjgDAJRXHgv9zolZ//Cr
+        b//8t3T/+bV1/+2rbv/JhVX/Vh0L/TgDAJJLDQAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAIAKjkF
+        AI85BQDVOQUA8jkFAPI5BQDVOQUAjzgCACoAAAAAAAAAAAAAAAAAAAAA+B8AAOAHAADAAwAAgAEAAIAB
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAAgAEAAMADAADgBwAA+B8AAA==
+</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>تسجيل شجرة الحسابات</value>
+  </data>
+  <data name="&gt;&gt;TreeListColname.Name" xml:space="preserve">
+    <value>TreeListColname</value>
+  </data>
+  <data name="&gt;&gt;TreeListColname.Type" xml:space="preserve">
+    <value>DevExpress.XtraTreeList.Columns.TreeListColumn, DevExpress.XtraTreeList.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;TreeListColumn1.Name" xml:space="preserve">
+    <value>TreeListColumn1</value>
+  </data>
+  <data name="&gt;&gt;TreeListColumn1.Type" xml:space="preserve">
+    <value>DevExpress.XtraTreeList.Columns.TreeListColumn, DevExpress.XtraTreeList.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;treeListBand1.Name" xml:space="preserve">
+    <value>treeListBand1</value>
+  </data>
+  <data name="&gt;&gt;treeListBand1.Type" xml:space="preserve">
+    <value>DevExpress.XtraTreeList.Columns.TreeListBand, DevExpress.XtraTreeList.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;ImageCollection1.Name" xml:space="preserve">
+    <value>ImageCollection1</value>
+  </data>
+  <data name="&gt;&gt;ImageCollection1.Type" xml:space="preserve">
+    <value>DevExpress.Utils.ImageCollection, DevExpress.Utils.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>AccountsTreeFrm</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>DevExpress.XtraEditors.XtraForm, DevExpress.Utils.v16.1, Version=16.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a</value>
+  </data>
+</root>
